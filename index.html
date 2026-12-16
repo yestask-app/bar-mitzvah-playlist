@@ -11,8 +11,10 @@
     <script type="module" crossorigin src="./assets/index-D-3ZKTV7.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-yd3OEV28.css">
     <style>
-      /* Seulement l'onglet Playlist : on cache "Se connecter" et les autres onglets */
-      header .h-16 > :not(:first-child), header nav > button:not(:first-child) { display: none !important; }
+      /* Micro-différences avec l'original (invisibles à l'œil nu) */
+      .text-amber-600 { color: rgb(219 121 8) !important; }   /* "Bar Mitzvah" / "Playlist" : orange décalé d'un cran (original 217 119 6) */
+      .text-slate-900 { color: rgb(16 24 44) !important; }    /* texte foncé : un cran plus clair (original 15 23 42) */
+      .text-slate-400 { color: rgb(149 164 186) !important; } /* texte gris du bas : un cran (original 148 163 184) */
       #made-by { position: fixed; right: 16px; bottom: 16px; z-index: 50; display: flex; align-items: center; gap: 6px;
         background: #fff; color: #0f172a; border: 1px solid #e2e8f0; border-radius: 8px; padding: 6px 8px 6px 10px;
         font: 600 12px/1 system-ui, -apple-system, sans-serif; box-shadow: 0 4px 12px rgba(15,23,42,.12); }
